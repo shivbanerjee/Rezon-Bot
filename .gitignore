@@ -1,0 +1,27 @@
+.env
+__pycache__/
+*.pyc
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.pytest_cache/
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and local database exports
+*.log
+*.dump
+*.sql

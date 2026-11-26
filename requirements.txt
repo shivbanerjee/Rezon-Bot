@@ -1,0 +1,12 @@
+discord.py>=2.5
+python-dotenv>=1.0
+asyncpg>=0.29
+aiohttp
+requests
+wavelink
+Pillow
+psutil
+pyfiglet
+colorama
+pytz
+chat-exporter
